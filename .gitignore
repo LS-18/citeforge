@@ -1,0 +1,47 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & private keys — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+secrets/
+
+# Generated runtime data, databases, media & queues
+data/
+output/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
